@@ -3,3 +3,6 @@ outs:
   size: 60128
   hash: md5
   path: y_train_v1.npy
+meta:
+  version : v0.2
+  date: 02/10/2025
